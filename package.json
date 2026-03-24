@@ -1,0 +1,17 @@
+{
+  "name": "genesis-protocol",
+  "version": "1.0.0",
+  "description": "Autonomous crypto agent with ERC-8004 verifiable trust",
+  "main": "agent/index.js",
+  "scripts": {
+    "agent": "node agent/index.js",
+    "register": "node agent/index.js register",
+    "status": "node agent/index.js status"
+  },
+  "keywords": ["erc-8004", "autonomous-agent", "crypto", "0g", "hackathon"],
+  "author": "skazi10",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.16.0"
+  }
+}
